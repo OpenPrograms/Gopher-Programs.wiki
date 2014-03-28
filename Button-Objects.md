@@ -13,7 +13,7 @@ Button objects can only be created after you have a [[gui object|GUI Objects]], 
 <dt> style </dt>
 <dd>The [[style table|Styles]] to use on this gui. By default, inherits the style of it's parent gui object.</dd>
 <dt> gui </dt>
-<dd> the gui object this label is contained by. </dd>
+<dd> the gui object this Button is contained by. </dd>
 </dl>
 
 ### Methods
@@ -29,7 +29,7 @@ Button objects can only be created after you have a [[gui object|GUI Objects]], 
 ## Styles
 Styles specific to buttons are applied in [[gui style sheets|GSS]] using the selector "button". Buttons are focusable, so they can be affected styles with the :focus state.
 
-Buttons will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the label object, ex, "button.text-color=0x00ffff" would make the button's label text bright cyan. 
+Buttons will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the Button object, ex, "button.text-color=0x00ffff" would make the button's label text bright cyan. 
 
 For more general information on styles, see the [[styles page|Styles]]
 

@@ -1,5 +1,5 @@
 #Overview
-Gui objects, created by calling [[gml.create|gml#create]], are the root elements of any gui you make with gml.
+Gui objects, created by calling [[gml.create|gml#create]], are the root elements of any gui you make with gml. All common gui elements are created through these gui objects, using the gui:addXXXX methods. Guis act as containers, with all child elements contained entirely inside their bounds. Depending on the styles, they can have a border on some or all sides; these borders are excluded from the "body" of the container, and can not be overlapped by contained components.
 
 ## Members:
 ### Properties
@@ -20,15 +20,15 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 <dd>Adds an event handler. Same as calling event.listen, but the gui will call event.listen when the gui is run, and automatically call gui.ignore to remove it again when the gui closes.</dd>
 <dt>gui:changeFocusTo(targetElement)</dt>
 <dd>Gives focus to the passed gui element, triggering relevant events and redrawing as needed.</dd>
-<dt>gui:addLabel(x,y,w,text)</dt>
+<dt>gui:addLabel(x,y,width,text)</dt>
 <dd>Adds a [[label|Label Objects]] to the gui with the specified properties. Returns the label object.</dd>
-<dt>gui:addButton(x,y,w,h,label,onClick)</dt>
+<dt>gui:addButton(x,y,w,height,label,onClick)</dt>
 <dd>Adds a [[button|Button Objects]]. onClick is a function to be called when the button is clicked on. Returns the button object.</dd>
-<dt>gui:addTextField(x,y,w)</dt>
+<dt>gui:addTextField(x,y,width)</dt>
 <dd>Adds a [[textfield|Textfield Objects]], for entering text.</dd>
-<dt>gui:addScrollBarV(x,y,h,maxScroll,onScroll)</dt>
+<dt>gui:addScrollBarV(x,y,height,maxScroll,onScroll)</dt>
 <dd> Adds a [[vertical scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
-<dt>gui:addScrollBarV(x,y,h,maxScroll,onScroll)</dt>
+<dt>gui:addScrollBarH(x,y,width,maxScroll,onScroll)</dt>
 <dd> Adds a [[horizontal scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
 </dl>
 

@@ -32,7 +32,6 @@ The labels' will inherit the style table used by their containing gui, unless th
 For more general information on styles, see the [[styles page|Styles]]
 
 ###Style Properties
-***NOTE*** *gui elements do not currently support borders! But they will, as soon as I separate the border drawing code from the button methods into a common method.*
 
 |Propery|Value Type|Description|
 |-------|----------|-----------|
@@ -40,5 +39,3 @@ For more general information on styles, see the [[styles page|Styles]]
 |text-background|int<sup><a href="#subscript1">1</a></sup>|the background color used for the label|
 
 <a name=subscript1></a><sup>1</sup>colors are 24-bit, with 8 bits each R, G, and B, and can be given as normal integers, like 0 (which would be black), or hex values, like 0xff0000 (red).
-
-<a name=subscript2></a><sup>2</sup>Characters can be single-character strings, like "+", or unicode character references in hexadecimal, ex, 0x263a is a smiley face symbol.

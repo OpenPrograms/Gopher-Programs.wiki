@@ -3,7 +3,7 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 
 ## Members:
 ### Properties
-* **style** The [[style table|styles]] to use on this gui. Style table can be loaded with gml.loadStyle(), by default an included default style will be used.
+* **style** The [[style table|Styles]] to use on this gui. Style table can be loaded with gml.loadStyle(), by default an included default style will be used.
 * **posX, posY, width, height** The position and dimensions of the gui, in screen coordinates.
   
 ### Methods
@@ -15,4 +15,35 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 *   **gui:addButton(x,y,w,h,label,onClick)** Adds a button. onClick is a function to be called when the button is clicked on. Returns the button object.
 *   **gui:addTextField(x,y,w)** Adds a textfield object, for entering text.
 
+## Styles
+Styles specific to gui are applied using the element "gui."
+At present, GUIs have no states, so there are no valid :state modifiers that will affect gui styling.
 
+For more general information see the [[styles page|Styles]]
+###Style Properties
+***NOTE*** *gui elements do not currently support borders! But they will, as soon as I separate the border drawing code from the button methods into a common method.*
+
+|Propery|Value Type|Description|
+|-------|----------|-----------|
+|border| boolean | should this gui have a border|
+|border-top|boolean|is there a border on the top edge?|
+|border-buttom|boolean|bottom...|
+|border-left| boolean|no other border properties have any|
+|border-right|boolean|effect unless "border" is true|
+|border-color-fg| int<sup><a href="#subscript1">1</a></sup>| the fg color of characters in the border|
+|border-color-bg|int<sup><a href="#subscript1">1</a></sup>|the bg color used for the border|
+|border-ch-top|char<sup><a href="#subscript2">2</a></sup>|the character or unicode hex value used for top border|
+|border-ch-bottom|char<sup><a href="#subscript2">2</a></sup>| character used for the bottom border|
+|border-ch-left|char<sup><a href="#subscript2">2</a></sup>|character used to draw the left border|
+|border-ch-right|char<sup><a href="#subscript2">2</a></sup>|character used to draw the right border|
+|border-ch-corner-topleft|char<sup><a href="#subscript2">2</a></sup>|character used to draw the top-left corner|
+|border-ch-corner-bottomleft|char<sup><a href="#subscript2">2</a></sup>|character used to draw the bottom-left corner|
+|border-ch-corner-topright|char<sup><a href="#subscript2">2</a></sup>|character used to draw the top-right corner|
+|border-ch-corner-bottomright|char<sup><a href="#subscript2">2</a></sup>|character used to draw the bottom-right corner|
+|fill-color-fg|int<sup><a href="#subscript1">1</a></sup>|fg color of the char filling the body of the window|
+|fill-color-bg|int<sup><a href="#subscript1">1</a></sup>|bg color to fill the body of the gui|
+|fill-ch|char<sup><a href="#subscript2">2</a></sup>|character to fill the body of the gui|
+
+<a name=subscript1></a><sup>1</sup>colors are 24-bit, with 8 bits each R, G, and B, and can be given as normal integers, like 0 (which would be black), or hex values, like 0xff0000 (red).
+
+<a name=subscript2></a><sup>2</sup>Characters can be single-character strings, like "+", or unicode character references in hexadecimal, ex, 0x263a is a smiley face symbol.

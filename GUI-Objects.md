@@ -11,9 +11,9 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 *   **gui:close()** Closes the gui, cleaning up the screen and restoring term to it's state prior to running the gui. At this point gui:run will exit. Can also close the gui by pushing an event "gui_close"
 *   **gui:addHandler(event,function)** - adds an event handler. Same as calling event.listen, but the gui will call event.listen when the gui is run, and automatically call gui.ignore to remove it again when the gui closes.
 *   **gui:changeFocusTo(targetElement)** Gives focus to the passed gui element, triggering relevant events and redrawing as needed.    	
-*   **gui:addLabel(x,y,w,text)** Adds a label to the gui with the specified properties. Returns the label object.
-*   **gui:addButton(x,y,w,h,label,onClick)** Adds a button. onClick is a function to be called when the button is clicked on. Returns the button object.
-*   **gui:addTextField(x,y,w)** Adds a textfield object, for entering text.
+*   **gui:addLabel(x,y,w,text)** Adds a [[label|Label Objects]] to the gui with the specified properties. Returns the label object.
+*   **gui:addButton(x,y,w,h,label,onClick)** Adds a [[button|Button Objects]]. onClick is a function to be called when the button is clicked on. Returns the button object.
+*   **gui:addTextField(x,y,w)** Adds a [[textfield|Textfield Objects]], for entering text.
 
 ## Styles
 Styles specific to gui are applied using the element "gui."

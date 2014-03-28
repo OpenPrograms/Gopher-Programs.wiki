@@ -5,6 +5,7 @@ GML aims to provide a very robust foundation, automatically providing as many of
 
 GML stands for Gui Markup Languages, for reasons that will not become obvious until much later in it's development.
 
+This wiki contains detailed pages on each type of object, listing it's methods and properties. If you prefer, you can dive right in and look at the [sample programs in the source repo](https://github.com/OpenPrograms/Gopher-Programs/tree/master/gml/bin), which will be kept up-to-date and demonstrate all implemented features of the library. For a quick start on style, you can check out the [default gss style definition](https://github.com/OpenPrograms/Gopher-Programs/blob/master/gml/lib/default.gss), also in the repo.
 ## Features:
 still in development, there are currently only 4 types of gui elements available:
 

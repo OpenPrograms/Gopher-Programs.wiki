@@ -17,9 +17,11 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 
 ## Styles
 Styles specific to gui are applied using the element "gui."
-At present, GUIs have no states, so there are no valid :state modifiers that will affect gui styling.
+At present, GUIs have no states, so there are no valid :state modifiers that will affect gui styling. The gui's assigned style table will be inherited by all components in it, unless they override with their own style table. If no styles are specified, the default style will be used.
 
-For more general information see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|Styles]]
+
+
 ###Style Properties
 ***NOTE*** *gui elements do not currently support borders! But they will, as soon as I separate the border drawing code from the button methods into a common method.*
 

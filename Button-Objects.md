@@ -5,13 +5,13 @@ Button objects can only be created after you have a [[gui object|GUI Objects]], 
 ### Properties
 <dl>
 <dt> posX, posY, width, height </dt>
-<dd>The position and dimensions of the gui, in screen coordinates.</dd>
+<dd>The position and dimensions of the button, in screen coordinates.</dd>
 <dt> text </dt>
 <dd> The text of the button. What it says, basically.</dd>
 <dt> onClick</dt>
 <dd> A function that will be called when the button is activated, by clicking or by pressing "enter" when it has focus.</dd>
 <dt> style </dt>
-<dd>The [[style table|Styles]] to use on this gui. By default, inherits the style of it's parent gui object.</dd>
+<dd>The [[style table|Styles]] to use on this button. By default, inherits the style of it's parent gui object.</dd>
 <dt> gui </dt>
 <dd> the gui object this Button is contained by. </dd>
 </dl>
@@ -37,7 +37,7 @@ For more general information on styles, see the [[styles page|Styles]]
 
 |Propery|Value Type|Description|
 |-------|----------|-----------|
-|border| boolean | should this gui have a border|
+|border| boolean | should this button have a border|
 |border-top|boolean|is there a border on the top edge?|
 |border-buttom|boolean|bottom...|
 |border-left| boolean|no other border properties have any|
@@ -53,8 +53,8 @@ For more general information on styles, see the [[styles page|Styles]]
 |border-ch-corner-topright|char<sup><a href="#subscript2">2</a></sup>|character used to draw the top-right corner|
 |border-ch-corner-bottomright|char<sup><a href="#subscript2">2</a></sup>|character used to draw the bottom-right corner|
 |fill-color-fg|int<sup><a href="#subscript1">1</a></sup>|fg color of the char filling the body of the window|
-|fill-color-bg|int<sup><a href="#subscript1">1</a></sup>|bg color to fill the body of the gui|
-|fill-ch|char<sup><a href="#subscript2">2</a></sup>|character to fill the body of the gui|
+|fill-color-bg|int<sup><a href="#subscript1">1</a></sup>|bg color to fill the body of the button|
+|fill-ch|char<sup><a href="#subscript2">2</a></sup>|character to fill the body of the button|
 |text-color|int<sup><a href="#subscript1">1</a></sup>|color used for the button's label|
 |text-background|int<sup><a href="#subscript1">1</a></sup>|background color used for button's label|
 

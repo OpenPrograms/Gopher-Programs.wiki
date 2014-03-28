@@ -5,11 +5,11 @@ Label objects can only be created after you have a [[gui object|GUI Objects]], b
 ### Properties
 <dl>
 <dt> posX, posY, width, height </dt>
-<dd>The position and dimensions of the gui, in screen coordinates.</dd>
+<dd>The position and dimensions of the label, with position in it's gui's coordinates.</dd>
 <dt> text </dt>
 <dd> The text of the label. What it says, basically.</dd>
 <dt> style </dt>
-<dd>The [[style table|Styles]] to use on this gui. Style table can be loaded with gml.loadStyle(), by default an included default style will be used.</dd>
+<dd>The [[style table|Styles]] to use on this label. If unset, inherits from it's parent gui.</dd>
 <dt> gui </dt>
 <dd> the gui object this label is contained by. </dd>
 </dl>

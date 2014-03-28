@@ -17,7 +17,7 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 
 ## Styles
 Styles specific to gui are applied using the element "gui."
-At present, GUIs have no states, so there are no valid :state modifiers that will affect gui styling. The gui's assigned style table will be inherited by all components in it, unless they override with their own style table. If no styles are specified, the default style will be used.
+At present, GUIs have no states, so there are no valid :state modifiers that will affect gui styling. The gui's assigned style table will be inherited by all components in it, unless they override with their own style table. If no styles are specified, the default style will be used. Individual style properties can also be set as values directly on the gui object, ex, "gui.fill-color=0x00ffff". Styles assigned directly this way will *not* be inherited, but affect only that element.
 
 For more general information on styles, see the [[styles page|Styles]]
 

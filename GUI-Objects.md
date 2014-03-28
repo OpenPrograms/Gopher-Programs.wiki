@@ -26,6 +26,10 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 <dd>Adds a [[button|Button Objects]]. onClick is a function to be called when the button is clicked on. Returns the button object.</dd>
 <dt>gui:addTextField(x,y,w)</dt>
 <dd>Adds a [[textfield|Textfield Objects]], for entering text.</dd>
+<dt>gui:addScrollBarV(x,y,h,maxScroll,onScroll)</dt>
+<dd> Adds a [[vertical scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
+<dt>gui:addScrollBarV(x,y,h,maxScroll,onScroll)</dt>
+<dd> Adds a [[horizontal scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
 </dl>
 
 ## Styles

@@ -36,7 +36,6 @@ For more general information on styles, see the [[styles page|Styles]]
 
 
 ###Style Properties
-***NOTE*** *gui elements do not currently support borders! But they will, as soon as I separate the border drawing code from the button methods into a common method.*
 
 |Propery|Value Type|Description|
 |-------|----------|-----------|

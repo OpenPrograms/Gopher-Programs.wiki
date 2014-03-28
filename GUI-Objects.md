@@ -64,4 +64,4 @@ For more general information on styles, see the [[styles page|Styles]]
 
 <a name=subscript1></a><sup>1</sup>colors are 24-bit, with 8 bits each R, G, and B, and can be given as normal integers, like 0 (which would be black), or hex values, like 0xff0000 (red).
 
-<a name=subscript2></a><sup>2</sup>Characters can be single-character strings, like "+", or unicode character references in hexadecimal, ex, 0x263a is a smiley face symbol.
+<a name=subscript2></a><sup>2</sup>Characters can be single-character strings, like "+", or hexadecimal unicode identifiers in the format "U+xxxx", ex, U+263a is a smiley face symbol.

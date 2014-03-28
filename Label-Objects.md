@@ -1,5 +1,5 @@
 #Overview
-Label objects can only be created after you have a [[gui object|GUI Objects]], by calling the gui's [[addLabel|GUI Object#addLabel]] method. They are the most boring of all elements, capable of doing nothing but sitting there, saying stuff.
+Label objects can only be created after you have a [[gui object|GUI Objects]], by calling the gui's [[addLabel|GUI Objects#addLabel]] method. They are the most boring of all elements, capable of doing nothing but sitting there, saying stuff.
 
 ## Members:
 ### Properties

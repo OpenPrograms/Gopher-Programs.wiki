@@ -25,7 +25,9 @@ A button. Click on it, stuff happens. Focusable, also clicked if you hit enter w
 
 #### [[TextField|Textfield Objects]] 
 A one-line text input field. Focusable, handles the full array of keyboard and mouse input in every way you could hope for. Field scrolls to hold arbitrarily long input strings.
-   
+
+#### [[ListBox|ListBox Objects]]
+Has a list of items with built-in scroll bar, click to select items... y'know, *ListBoxes*. Boxes with lists in them.    
 
 ### Other Features
 #### Clipboard 

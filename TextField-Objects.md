@@ -38,7 +38,7 @@ Styles specific to TextFields are applied in [[gui style sheets|GSS]] using the 
 
 The textfield will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the TextField object, ex, "textfield["selected-color"]=0x00ffff" would make the selected text bright cyan. 
 
-For more general information on styles, see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|GSS]]
 
 ### Style Properties
 

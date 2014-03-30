@@ -26,6 +26,13 @@ ScrollBars come in horizontal and vertical varieties. ScrollBar objects can only
 <dd>Forces the scrollbar to be redrawn immediately. Useful if you've been directly manipulating it's style or properties from code and need those changes to update.</dd>
 </dl>
 
+### Handlers
+Handlers are properties that can be set to functions that will be called when certain events happen. Some handlers are common to all components, like onClick, while others are specific to certain types, like onScroll. However, some common handlers are implemented internally, and overriding them can cause undesired results. Only those events listed on these pages for a given element type should be assigned in your programs.
+<dl>
+<dt>onScroll(scrollbar,scrollPos)</dt>
+<dd>Called whenever the scrollbar is scrolled, by clicking or dragging.</dd>
+</dl>
+
 ## Styles
 Styles specific to ScrollBars are applied in [[gui style sheets|GSS]] using the element "scrollbar". At present, ScrollBars have no states, so there are no valid gss :state modifiers that will affect gui styling. 
 

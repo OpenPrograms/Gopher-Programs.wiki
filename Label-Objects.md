@@ -24,6 +24,21 @@ Label objects can only be created after you have a [[gui object|GUI Objects]], b
 <dd>Forces the label to be redrawn immediately. Useful if you've been directly manipulating it's style or properties from code and need those changes to update.</dd>
 </dl>
 
+### Handlers
+Handlers are properties that can be set to functions that will be called when certain events happen. Some handlers are common to all components, like onClick, while others are specific to certain types, like onScroll. However, some common handlers are implemented internally, and overriding them can cause undesired results. Only those events listed on these pages for a given element type should be assigned in your programs.
+<dl>
+<dt>onClick(label,mouseX,mouseY,button)</dt>
+<dd>Called whenever the label is clicked on.</dd>
+<dt>onDoubleClick(label,mouseX,mouseY,button)</dt>
+<dd>Called when you double-click on the label. </dd>
+<dt>onBeginDrag(label,mouseX,mouseY,button)</dt>
+<dd>Called when the player begins to drag after clicking and holding on a label. Always follows an onBeginDrag, many of these can be received, and then a final onDrop event will be received when the user released the button. This function can optionally return a [[drag proxy|Drag and Drop Features]], an object which will be held by the gui and send the remaining onDrag and onDrop events, </dd>
+<dt>onDrag(label,mouseX,mouseY)</dt>
+<dd>called when the player drags after clicking on a label. Always follows an onBeginDrag, many of these can be received, and then a final onDrop event will be received.</dd>
+<dt>onDrop(label,mouseX,mouseY,dropOver)</dt>
+<dd>Called when the player releases the mouse button after dragging a label. The dropOver argument is the gui element the mouse was over when the drop occurred. </dd>
+</dl>
+
 ## Styles
 Styles specific to labels are applied in [[gui style sheets|GSS]] using the element "label". At present, Labels have no states, so there are no valid gss :state modifiers that will affect gui styling. 
 

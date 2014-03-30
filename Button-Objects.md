@@ -48,7 +48,7 @@ Styles specific to buttons are applied in [[gui style sheets|GSS]] using the sel
 
 Buttons will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the Button object, ex, "button.text-color=0x00ffff" would make the button's label text bright cyan. 
 
-For more general information on styles, see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|GSS]]
 
 ###Style Properties
 

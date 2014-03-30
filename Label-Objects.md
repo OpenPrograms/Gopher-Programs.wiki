@@ -44,7 +44,7 @@ Styles specific to labels are applied in [[gui style sheets|GSS]] using the elem
 
 The labels' will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the label object, ex, "label.text-color=0x00ffff" would make the label text bright cyan. 
 
-For more general information on styles, see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|GSS]]
 
 ###Style Properties
 

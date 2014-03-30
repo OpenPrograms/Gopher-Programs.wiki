@@ -44,7 +44,7 @@ Styles specific to ListBoxes are applied in [[gui style sheets|GSS]] using the e
 
 The ListBoxes and their sub-elements will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the ListBox object, ex, "listbox.text-color=0x00ffff" would make the listbox text bright cyan. 
 
-For more general information on styles, see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|GSS]]
 
 
 ###Style Properties

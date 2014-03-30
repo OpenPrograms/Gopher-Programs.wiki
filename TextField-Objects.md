@@ -25,6 +25,14 @@ There are a lot more properties to TextFields, but there's really no good reason
 <dd>Forces the TextField to be redrawn immediately. Useful if you've been directly manipulating it's style or properties from code and need those changes to update.</dd>
 </dl>
 
+
+### Handlers
+Handlers are properties that can be set to functions that will be called when certain events happen. Some handlers are common to all components, like onClick, while others are specific to certain types, like onScroll. However, some common handlers are implemented internally, and overriding them can cause undesired results. Only those events listed on these pages for a given element type should be assigned in your programs.
+<dl>
+<dt>onDoubleClick(textfield,mouseX,mouseY,textfield)</dt>
+<dd>Called when you double-click on the textfield. </dd>
+</dl>
+
 ## Styles
 Styles specific to TextFields are applied in [[gui style sheets|GSS]] using the element "textfield". Like [[Buttons|Button Objects]], the only gss-recognized state that currently applies to TextFields is :focus.
 

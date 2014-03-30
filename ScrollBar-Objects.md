@@ -38,7 +38,7 @@ Styles specific to ScrollBars are applied in [[gui style sheets|GSS]] using the 
 
 ScrollBars will inherit the style table used by their containing gui, unless they are explicitly given their own style table. Individual style properties can also be set as values directly on the object, ex, "scrollbar.grip-color-fg=0x00ffff" would make the scroll bar's grip bright cyan. 
 
-For more general information on styles, see the [[styles page|Styles]]
+For more general information on styles, see the [[styles page|GSS]]
 
 ###Style Properties
 

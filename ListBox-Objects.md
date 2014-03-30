@@ -23,6 +23,20 @@ ListBoxes are really great. They're sortof boxy, and they list things. Also, the
 <dd>Unhides, or shows, the ListBox .</dd>
 <dt>listbox:draw()</dt>
 <dd>Forces the ListBox to be redrawn immediately. Useful if you've been directly manipulating it's style or properties from code and need those changes to update.</dd>
+<dt>listbox:select(index)</dt>
+<dd>Set the selected item to the specified index into the listbox's current list. Will scroll if needed to ensure the selected item is displayed.</dd>
+<dt>listbox:getSelected()</dt>
+<dd>Returns the text of the selected item in the list.</dd>
+<dt>listbox:updateList(list)</dt>
+<dd>Replaces the current list with your new list and redraws.</dd>
+</dl>
+### Handlers
+Handlers are properties that can be set to functions that will be called when certain events happen. Some handlers are common to all components, like onClick, while others are specific to certain types, like onScroll. However, some common handlers are implemented internally, and overriding them can cause undesired results. Only those events listed on these pages for a given element type should be assigned in your programs.
+<dl>
+<dt>onChange(listBox,prevIndex,selectedIndex)</dt>
+<dd>Called whenever the selected item on the list changes, whether by clicking, arrow keys, or the select() method.</dd>
+<dt>onDoubleClick(listBox,mouseX,mouseY,button)</dt>
+<dd>Called when you double-click on the list box. </dd>
 </dl>
 
 ## Styles

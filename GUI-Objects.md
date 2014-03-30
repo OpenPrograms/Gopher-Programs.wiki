@@ -30,6 +30,8 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 <dd> Adds a [[vertical scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
 <dt>gui:addScrollBarH(x,y,width,maxScroll,onScroll)</dt>
 <dd> Adds a [[horizontal scrollbar|ScrollBar Objects]], for, y'know, scrolling.</dd>
+<dt>gui:addListBox(x,y,width,height,list)</dt>
+<dd> Adds a [[ListBox|ListBox Objects]], which are really quite adept at listing things, and also scrolling, thanks to their integrated scroll bar.</dd>
 </dl>
 
 ## Styles

@@ -8,4 +8,4 @@ parent is optional, and will default to the primary gpu component. You could pas
 
 Once you have your buffer, draw to it as you would a gpu, using `buffer.set`, `buffer.setForeground`, and `buffer.setBackground`. When you're done, just call buffer.flush() and the changes will be written through to the parent. 
 
-Note that in the current implementation, `buffer.fill`, `buffer.copy`, and `buffer.get` will all cause an immediate flush of the buffer. There are plans to address at least the first two in future versions, though buffer.get will likely always f
+Note that in the current implementation, `buffer.fill`, `buffer.copy`, and `buffer.get` will all cause an immediate flush of the buffer. There are plans to address at least the first two in future versions, though buffer.get will likely always flush, due to the high cost of extracting from the array of spans and the low cost of just calling gpu.get.

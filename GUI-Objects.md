@@ -20,6 +20,8 @@ Gui objects, created by calling [[gml.create|gml#create]], are the root elements
 <dd>Adds an event handler. Same as calling event.listen, but the gui will call event.listen when the gui is run, and automatically call gui.ignore to remove it again when the gui closes.</dd>
 <dt>gui:changeFocusTo(targetElement)</dt>
 <dd>Gives focus to the passed gui element, triggering relevant events and redrawing as needed.</dd>
+<dt>gui:draw()</dt>
+<dd>Redraws the entire gui. Shouldn't be necessary unless you've drawn over the gui with non-gui drawing code.</dd>
 <dt>gui:addLabel(x,y,width,text)</dt>
 <dd>Adds a [[label|Label Objects]] to the gui with the specified properties. Returns the label object.</dd>
 <dt>gui:addButton(x,y,w,height,label,onClick)</dt>

@@ -4,9 +4,9 @@ A canvas is created like this:
 
     local myCanvas=canvas.create(width,height,depth,parent)
 
-All arguments are optional, and will default to the primary gpu and it's resolution and color depth if unspecified, so canvas.create() would create a full-screen canvas matching the current gpu settings.
+All arguments are optional, and will default to the primary gpu and it's resolution and color depth if unspecified, so `canvas.create()` would create a full-screen canvas matching the current gpu settings.
 
-You can draw to this canvas by calling it's methods, ex, 'myCanvas.fill(1,1,width,height,"x")' would fill the entire canvas with "x" characters in the current foreground and background colors. All the gpu get and set methods can be called, with the same arguments, as documented [on the OpenComputer wiki](https://github.com/MightyPirates/OpenComputers/wiki/Component-GPU). 
+You can draw to this canvas by calling it's methods, ex, `myCanvas.fill(1,1,width,height,"x")` would fill the entire canvas with "x" characters in the current foreground and background colors. All the gpu get and set methods can be called, with the same arguments, as documented [on the OpenComputer wiki](https://github.com/MightyPirates/OpenComputers/wiki/Component-GPU). 
 
 Note that while they have setResolution and setDepth methods, canvases do not currently support changing resolution or color depth, and any attempt to pass these functions anything but the current resolution and depth will throw an error, while passing the current values will return false, like the gpu equivalents.
 
@@ -16,4 +16,4 @@ Once you're done drawing and want the results to actually appear on screen, you 
 
 This will make it draw to it's parent object, with it's top-left corner at position x,y. 
 
-see also: [[gpuBuffers|gpuBuffer Library]]
+see also: [[gfxBuffer Library]]

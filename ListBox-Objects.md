@@ -37,6 +37,8 @@ Handlers are properties that can be set to functions that will be called when ce
 <dd>Called whenever the selected item on the list changes, whether by clicking, arrow keys, or the select() method.</dd>
 <dt>onDoubleClick(listBox,mouseX,mouseY,button)</dt>
 <dd>Called when you double-click on the list box. </dd>
+<dt>onEnter(listBox)</dt>
+<dd>Called when the user presses the the enter/return key while the listBox has focus on an item.</dd>
 </dl>
 
 ## Styles

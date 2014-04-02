@@ -5,6 +5,8 @@ Welcome to the Gophers-Programs wiki!
 ###[[GML|GML]]
 A GUI library for [OpenComputers](https://github.com/MightyPirates/OpenComputers)
 
+###[[gmlDialogs Library]]
+The gmlDialogs library adds a set of pre-defined, standard dialog boxes that can be used from any program, whether it uses gml or not. Currently only includes the filePicker dialog, which opens a gui for selecting a target to save or load a file. 
 
 ###Support Libraries
 There are a few libraries used by and included in the gml package which can also be used independently of the gml gui library itself.

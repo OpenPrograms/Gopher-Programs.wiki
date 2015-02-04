@@ -50,11 +50,11 @@ these properties would only affect labels that have had their class set to "awes
 
 #####State modifier
 States are the second kind of selector modifier. Unlike classes, which are usually set when designing your gui and don't change during the program, states do change. There are only a few valid states recognized by gss, and any others will throw an error while loading the style. The valid states are:
-*enabled
-*disabled
-*checked
-*focus
-*selected
+* enabled
+* disabled
+* checked
+* focus
+* selected
 The meanings of these should be fairly self-explanatory, but to give some examples, a component has focus when you have tabbed to or clicked on it, and only one element ever has focus at a time. More than one can be selected, though, and selected is used by [[listboxes|ListBox Objects]] to indicate which label in their list 
 is selected.
 

@@ -55,6 +55,7 @@ States are the second kind of selector modifier. Unlike classes, which are usual
 * checked
 * focus
 * selected
+
 The meanings of these should be fairly self-explanatory, but to give some examples, a component has focus when you have tabbed to or clicked on it, and only one element ever has focus at a time. More than one can be selected, though, and selected is used by [[listboxes|ListBox Objects]] to indicate which label in their list 
 is selected.
 
